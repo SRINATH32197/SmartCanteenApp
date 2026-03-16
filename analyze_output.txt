@@ -1,0 +1,1 @@
+[info] The constant name '_SECRET_KEY' isn't a lowerCamelCase identifier (E:\personal_git\Flutter_projects\flutter_application_mobail\lib\services\secure_qr_service.dart:12:23)
